@@ -15,8 +15,8 @@
 ![](https://github.com/cs327e-spring2019/snippets/blob/master/Screenhots/three%20dots.PNG)
 
 7. Under **Settings**, you will be able to change the Project name. Change the Project Name to your team name. Once you have changed the Project Name, click **Save**.
-8. Next, retrieve your GCP coupon code [here](https://google.secure.force.com/GCPEDU?cid=AhimiChz7a3GRhbwpTYEd7XLSmXuoFTVCoc00VCQx7V9%2FX%2FezQ%2FEnXFZr%2FVdQru5).
-9. After requesting your coupon, you will receive an email to verify your information and after verification you will receive the coupon code. **Make sure you are logged in with your gmail account (not utexas account)** and click [here](https://console.cloud.google.com/education) to activate your coupon. 
+8. Next, retrieve your GCP coupon from [here](https://google.secure.force.com/GCPEDU?cid=4V2dhmSOTtT3MDtIF0s09ynkSEsaF5TEzSBVVLZhhsjTVws6vBbUzmwCVVaMHFBr).
+9. After requesting your coupon, you will receive an email asking you to verify your information and after verification you will receive your coupon code. **Make sure you are logged in with your gmail account (not utexas account)** and click [here](https://console.cloud.google.com/education) to activate your coupon. 
 
 **BEFORE GOING AHEAD, CHECK AGAIN THAT YOU ARE LOGGED IN TO YOUR GMAIL ACCOUNT AND NOT THE UTEXAS.EDU ACCOUNT WHEN ACTIVATING THE COUPON CODE.**
 
@@ -28,8 +28,8 @@ Copy and paste your coupon code in the form and click **Accept and Continue**. T
 11. Next, click on **My projects**.
 12. Click on the three dots next to your newly created project.
 13. Click on **Change billing account** from the menu.
-14. In the dialog box, select **Elements of Databases** from the dropdown and click on **SET ACCOUNT**.
+14. In the dialog box, select **CS 327E - Elements of Databases Aug2020** from the dropdown and click on **SET ACCOUNT**.
 15. Next, click on the navigation menu on the top-left corner, select **IAM & admin**, and navigate to the **IAM** menu.
 16. Click on **Add** to add the instructor account as a co-owner of your GCP Project. This will give the instructors access to your GCP Project for grading and debugging purposes.
-17. Enter **cs327e.fall2020@gmail.com** in the **New Members** input box. Under **Role**, select **Project** and assign the **Owner** role to this email ID.
-18. Repeat steps 16 and 17 with your partner's gmail account in order to grant your partner rights to your GCP project. 
+17. Enter **cs327e.fall2020@gmail.com** in the **New Members** input box. Under **Role**, select **Project** and assign the **Owner** role to this email account.
+18. Repeat steps 16 and 17 with your partner's gmail account to grant your partner rights to your GCP project. 
