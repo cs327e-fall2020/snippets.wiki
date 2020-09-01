@@ -14,3 +14,15 @@ Follow this guide to set up your MySQL environment on GCP.
 12. Don't make any other changes. 
 13. Click the Create button to create your MySQL instance. 
 14. While your instance is being created, go to the Jupyter Setup guide to set up your Jupyter notebook environment. 
+15. Once your Jupyter environment is running, go to Jupyter Lab. 
+16. Open a terminal window and run `sudo apt-get install mysql-client`
+17. In your home directory, create a `.my.cnf` file with the following content:
+
+`[mysql]`
+`user=root`
+`password={password}`
+`host={private IP address}`
+
+Replace {password} with the root password and {private IP address} with the IP address of your MySQL instance. 
+
+18. From the terminal window, run `mysql`. If you are able to connect to your instance, your environment is set up properly. 
