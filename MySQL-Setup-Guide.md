@@ -18,11 +18,11 @@ Follow this guide to set up your MySQL environment on GCP.
 16. Open a terminal window and run `sudo apt-get install mysql-client`
 17. In your home directory, create a `.my.cnf` file with the following content:
 
-`[mysql]`
-`user=root`
-`password={password}`
-`host={private IP address}`
+`[mysql]`<br>
+`user=root`<br>
+`password={password}`<br>
+`host={private IP address}`<br>
 
-Replace {password} with the root password and {private IP address} with the IP address of your MySQL instance. 
+Replace `{password}` with your actual password and `{private IP address}` with the IP address of your MySQL instance. 
 
 18. From the terminal window, run `mysql`. If you are able to connect to your instance, your environment is set up properly. 
