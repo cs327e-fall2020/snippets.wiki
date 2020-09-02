@@ -2,7 +2,7 @@ Follow this guide to set up your MySQL environment on GCP.
 
 1. From the nav menu, click on **APIs & Services** and select Library. 
 2. Type **Compute Engine API** in the search bar and click the Enable button to enable the API. 
-3. From the nav menu, go to IAM and find your default Compute Engine service account. Click on the pencil icon next to it and add the Storage Admin role. Save the changes.  
+3. From the nav menu, go to **IAM** and find your default Compute Engine service account. Click on the pencil icon next to it and add the Storage Admin role. Save the changes.  
 4. From the nav menu, click on **SQL** and then click on Create Instance. 
 5. From the create an instance screen, click on **Choose MySQL**. 
 6. Name your Cloud SQL instance. For example, cs327e-mysql. 
