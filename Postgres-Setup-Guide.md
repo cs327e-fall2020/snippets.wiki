@@ -22,13 +22,13 @@ Follow this guide to set up your Postgres environment on GCP.
 `export PGPASSWORD={password}`<br>
 
 15. Run `source .bash_profile` to set the environment variables.
-16. Run `psql` to bring up the postgres client. If you see the following output, your environment is set up. 
+16. Run `psql` to bring up the postgres client. If you get the following output, your Postgres setup is complete. 
 
-`(base) jupyter@python-notebook:~$ psql
-psql (9.6.17, server 12.3)
-WARNING: psql major version 9.6, server major version 12.
-         Some psql features might not work.
-SSL connection (protocol: TLSv1.2, cipher: ECDHE-RSA-AES128-GCM-SHA256, bits: 128, compression: off)
-Type "help" for help.
+`(base) jupyter@python-notebook:~$ psql`<br>
+`psql (9.6.17, server 12.3)`<br>
+`WARNING: psql major version 9.6, server major version 12.`<br>
+         `Some psql features might not work.`<br>
+`SSL connection (protocol: TLSv1.2, cipher: ECDHE-RSA-AES128-GCM-SHA256, bits: 128, compression: off)`<br>
+`Type "help" for help.`<br>
 
-postgres=> `
+`postgres=> `<br>
