@@ -1,0 +1,34 @@
+Follow this guide to set up your Postgres environment on GCP.
+
+1. From the nav menu, click on **SQL** and then click on Create Instance. 
+1. From the create an instance screen, click on **Choose PostgreSQL**. 
+1. Name your Postgres instance. For example, pg. 
+1. Set a root password. Make sure you remember it!
+1. For region, choose us-central1 (Iowa) and Zone, Any. 
+1. For database version, accept the default, PostgreSQL 12. 
+1. Click on Configuration options
+1. Expand the Connectivity option and **uncheck Public IP** and **check Private IP**. 
+1. Expand the Backups, recovery and high availability option and uncheck Enable point-in-time recovery. 
+1. Don't make any other changes. 
+1. Click the Create button to create your Postgres instance. 
+1. While your instance is coming up, go to AI Platform Notebooks and start your Jupyter notebook instance. 
+1. Open a terminal window and run `sudo apt-get install postgresql-client` to install the Postgres client libraries. 
+1. Create a `.bash_profile` file with the following lines:
+
+`export PGDATABASE=postgres`<br>
+`export PGHOST={private IP}`<br>
+`export PGPORT=5432`<br>
+`export PGUSER=postgres`<br>
+`export PGPASSWORD={password}`<br>
+
+15. Run `source .bash_profile` to set the environment variables.
+16. Run `psql` to bring up the postgres client. If you see the following output, your environment is set up. 
+
+`(base) jupyter@python-notebook:~$ psql
+psql (9.6.17, server 12.3)
+WARNING: psql major version 9.6, server major version 12.
+         Some psql features might not work.
+SSL connection (protocol: TLSv1.2, cipher: ECDHE-RSA-AES128-GCM-SHA256, bits: 128, compression: off)
+Type "help" for help.
+
+postgres=> `
