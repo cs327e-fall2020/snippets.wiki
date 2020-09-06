@@ -5,7 +5,7 @@ Follow this guide to set up your Postgres environment on GCP.
 1. Name your Postgres instance. For example, pg. 
 1. Set a root password. Make sure you remember it!
 1. For region, choose us-central1 (Iowa) and Zone, Any. 
-1. For database version, accept the default, PostgreSQL 12. 
+1. For database version, select **PostgreSQL 9.6**. 
 1. Click on Configuration options
 1. Expand the Connectivity option and **uncheck Public IP** and **check Private IP**. 
 1. Expand the Backups, recovery and high availability option and uncheck Enable point-in-time recovery. 
@@ -25,9 +25,7 @@ Follow this guide to set up your Postgres environment on GCP.
 16. Run `psql` to bring up the postgres client. If you get the following output, your Postgres setup is complete. 
 
 `(base) jupyter@python-notebook:~$ psql`<br>
-`psql (9.6.17, server 12.3)`<br>
-`WARNING: psql major version 9.6, server major version 12.`<br>
-         `Some psql features might not work.`<br>
+`psql (9.6.17, server 9.6.18)`<br>
 `SSL connection (protocol: TLSv1.2, cipher: ECDHE-RSA-AES128-GCM-SHA256, bits: 128, compression: off)`<br>
 `Type "help" for help.`<br>
 
