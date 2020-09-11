@@ -21,7 +21,7 @@ Follow this guide to set up your Postgres environment on GCP.
 `export PGUSER=postgres`<br>
 `export PGPASSWORD={password}`<br>
 
-15. Run `source .bash_profile` to set the environment variables.
+15. Run `source .bash_profile` to set the environment variables or just open a new terminal window.
 16. Run `psql` to bring up the postgres client. If you get the following output, your Postgres setup is complete. 
 
 `(base) jupyter@python-notebook:~$ psql`<br>
