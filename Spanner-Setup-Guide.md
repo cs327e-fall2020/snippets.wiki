@@ -1,6 +1,6 @@
 Follow this guide to set up your environment for Spanner. 
 
-Install and Configure the Spanner Emulator:
+### Install and Configure the Spanner Emulator:
 1. `sudo apt-get install google-cloud-sdk-spanner-emulator`
 1. `gcloud beta emulators spanner start &`
 
@@ -26,7 +26,7 @@ Expected output: <br>
 `NAME             DISPLAY_NAME`<br>
 `emulator-config  Emulator Instance Config`
 
-Create Spanner instance and database:
+### Create Spanner instance and database:
 1. `gcloud spanner instances create span-instance --config=emulator-config --description="Spanner Test Instance" --nodes=1`
 
 Expected output: <br>
@@ -37,7 +37,7 @@ Expected output: <br>
 Expected output: <br>
 `Creating database...done.`
 
-Install Go (needed to run Spanner-cli):
+### Install Go (needed to run Spanner-cli):
 1. `curl -O https://storage.googleapis.com/golang/go1.15.2.linux-amd64.tar.gz`
 1. `tar -xvf go1.15.2.linux-amd64.tar.gz`
 1. `sudo chown -R root:root ./go`
@@ -52,7 +52,7 @@ Add variables to your .bash_profile:<br>
 6. `go help`
 
 
-Install and configure Spanner cli:
+### Install and configure Spanner cli:
 1. `go get -u github.com/cloudspannerecosystem/spanner-cli`
 
 Be patient. This command may take a couple minutes to run. <br>
