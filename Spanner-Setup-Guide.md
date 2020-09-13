@@ -13,7 +13,7 @@ Expected output:<br>
 `Activated [emulator].`<br>
 
 4. `gcloud config set auth/disable_credentials true`
-5. `gcloud config set project spanner-project` 
+5. `gcloud config set project span-project` 
 
 Expected output:<br>
 `Updated property [core/project].`<br>
@@ -32,10 +32,18 @@ Expected output: <br>
 Expected output: <br>
 `Creating instance...done.`
 
-2. `gcloud spanner databases create span-database --instance span-instance --ddl "CREATE TABLE T1 (Key INT64, Value STRING(MAX)) PRIMARY KEY (Key)"`
+2. `gcloud spanner databases create test-database --instance span-instance --ddl "CREATE TABLE T1 (Key INT64, Value STRING(MAX)) PRIMARY KEY (Key)"`
 
 Expected output: <br>
 `Creating database...done.`
+
+3. `gcloud spanner rows insert --table=T1 --database=test-database --instance=span-instance --data=Key=1,Value=TestValue1`
+
+4. `gcloud spanner databases execute-sql test-database --instance span-instance --sql "select * from TestTable"`
+
+Expected output: <br>
+`Key  Value` <br>
+`1    TestValue1` <br>
 
 ### Install Go (needed to run Spanner-cli):
 1. `curl -O https://storage.googleapis.com/golang/go1.15.2.linux-amd64.tar.gz`
@@ -51,27 +59,38 @@ Add variables to your .bash_profile:<br>
 5. `source .bash_profile`
 6. `go help`
 
-
 ### Install and configure Spanner cli:
 1. `go get -u github.com/cloudspannerecosystem/spanner-cli`
 
 Be patient. This command may take a couple minutes to run. <br>
 
-2. create a file named `.spanner_cli.cnf` with the following lines:
-
-`[spanner]`<br>
-`project = span-project`<br>
-`instance = span-instance`<br>
-`database = span-database`<br>
-
-3. `spanner-cli`
+2. `spanner-cli -p span-project -i span-instance -d test-database`
 
 Expected output: <br>
 `Connected.` <br>
 
+3. In the Spanner cli, run `show tables;`
 
-### Troubleshooting
+Expected output:<br>
++-------------------------+<br>
+| Tables_in_test-database |<br>
++-------------------------+<br>
+| T1                      |<br>
++-------------------------+<br>
+1 rows in set (0.00 sec)<br>
 
-If you run into problems connecting to your database with the cli, use the [gcloud spanner commands](https://cloud.google.com/sdk/gcloud/reference/beta/spanner) instead. 
+4. In the Spanner cli, run `select * from T1;`
+
+Expected output:<br>
++-----+------------+<br>
+| Key | Value      |<br>
++-----+------------+<br>
+| 1   | TestValue1 |<br>
++-----+------------+<br>
+1 rows in set (336.143us)<br>
+
+5. In the Spanner cli, run `exit;` to quit
+
+
 
 
