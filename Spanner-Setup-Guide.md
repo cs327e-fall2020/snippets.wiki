@@ -14,11 +14,11 @@ Expected output:<br>
 
 4. `gcloud config configurations activate emulator`
 4. `gcloud config set auth/disable_credentials true`
-5. `gcloud config set project span-project` 
+5. `gcloud config set project {your_project_id}` 
 
 Expected output:<br>
 `Updated property [core/project].`<br>
-`WARNING: You do not appear to have access to project [spanner-project] or it does not exist.`<br>
+`WARNING: You do not appear to have access to project [{your_project_id}] or it does not exist.`<br>
 
 6. `gcloud config set api_endpoint_overrides/spanner http://localhost:9020/`
 7. `gcloud spanner instance-configs list`
@@ -65,7 +65,7 @@ Add variables to your .bash_profile:<br> _(skip this section after initial setup
 
 Be patient. This command may take a couple minutes to run. <br>
 
-2. `spanner-cli -p span-project -i span-instance -d test-database`
+2. `spanner-cli -p {your_project_id} -i span-instance -d test-database`
 
 Expected output: <br>
 `Connected.` <br>
