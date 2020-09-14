@@ -1,17 +1,18 @@
-Follow this guide to set up your environment for Spanner. 
+Follow this guide to set up your environment for Spanner. Note that the initial setup requires more steps than subsequent setups. The steps which are not needed for subsequent setups are marked as such. 
 
 ### Install and Configure the Spanner Emulator:
-1. `sudo apt-get install google-cloud-sdk-spanner-emulator`
+1. `sudo apt-get install google-cloud-sdk-spanner-emulator` _(skip this step after initial setup)_
 1. `gcloud beta emulators spanner start &`
 
 Once you see `Cloud Spanner emulator running, REST server listening at localhost:9020, gRPC server listening at localhost:9010`, press Enter to return to the shell prompt. 
 
-3. `gcloud config configurations create emulator`
+3. `gcloud config configurations create emulator` _(skip this step after initial setup)_
 
 Expected output:<br>
 `Created [emulator].`<br>
 `Activated [emulator].`<br>
 
+4. `gcloud config configurations activate emulator`
 4. `gcloud config set auth/disable_credentials true`
 5. `gcloud config set project span-project` 
 
@@ -39,19 +40,19 @@ Expected output: <br>
 
 3. `gcloud spanner rows insert --table=T1 --database=test-database --instance=span-instance --data=Key=1,Value=TestValue1`
 
-4. `gcloud spanner databases execute-sql test-database --instance span-instance --sql "select * from TestTable"`
+4. `gcloud spanner databases execute-sql test-database --instance span-instance --sql "select * from T1"`
 
 Expected output: <br>
 `Key  Value` <br>
 `1    TestValue1` <br>
 
-### Install Go (needed to run Spanner-cli):
-1. `curl -O https://storage.googleapis.com/golang/go1.15.2.linux-amd64.tar.gz`
-1. `tar -xvf go1.15.2.linux-amd64.tar.gz`
-1. `sudo chown -R root:root ./go`
-1. `sudo mv go /usr/local`
+### Install Go (needed to run Spanner-cli): _(skip this section after initial setup)_
+1. `curl -O https://storage.googleapis.com/golang/go1.15.2.linux-amd64.tar.gz` 
+1. `tar -xvf go1.15.2.linux-amd64.tar.gz` 
+1. `sudo chown -R root:root ./go` 
+1. `sudo mv go /usr/local` 
 
-Add variables to your .bash_profile:<br>
+Add variables to your .bash_profile:<br> _(skip this section after initial setup)_
 `export GOPATH=$HOME/go`<br>
 `export PATH=$PATH:/usr/local/go/bin:$GOPATH/bin`<br>
 `export SPANNER_EMULATOR_HOST="localhost:9010"`<br>
@@ -59,8 +60,8 @@ Add variables to your .bash_profile:<br>
 5. `source .bash_profile`
 6. `go help`
 
-### Install and configure Spanner cli:
-1. `go get -u github.com/cloudspannerecosystem/spanner-cli`
+### Install and configure Spanner cli: 
+1. `go get -u github.com/cloudspannerecosystem/spanner-cli` _(skip this section after initial setup)_
 
 Be patient. This command may take a couple minutes to run. <br>
 
