@@ -61,7 +61,7 @@ Add variables to your .bash_profile:<br> _(skip this section after initial setup
 6. `go help`
 
 ### Install and configure Spanner cli: 
-1. `go get -u github.com/cloudspannerecosystem/spanner-cli` _(skip this section after initial setup)_
+1. `go get -u github.com/cloudspannerecosystem/spanner-cli` _(skip this step after initial setup)_
 
 Be patient. This command may take a couple minutes to run. <br>
 
