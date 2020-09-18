@@ -13,15 +13,15 @@ Expected output:<br>
 `Activated [emulator].`<br>
 
 4. `gcloud config configurations activate emulator`
-4. `gcloud config set auth/disable_credentials true`
-5. `gcloud config set project {your_project_id}` 
+5. `gcloud config set auth/disable_credentials true`
+6. `gcloud config set project {your_project_id}` 
 
 Expected output:<br>
 `Updated property [core/project].`<br>
 `WARNING: You do not appear to have access to project [{your_project_id}] or it does not exist.`<br>
 
-6. `gcloud config set api_endpoint_overrides/spanner http://localhost:9020/`
-7. `gcloud spanner instance-configs list`
+7. `gcloud config set api_endpoint_overrides/spanner http://localhost:9020/`
+8. `gcloud spanner instance-configs list`
 
 Expected output: <br>
 `NAME             DISPLAY_NAME`<br>
@@ -52,7 +52,7 @@ Expected output: <br>
 1. `sudo chown -R root:root ./go` 
 1. `sudo mv go /usr/local` 
 
-Add variables to your .bash_profile:<br> _(skip this section after initial setup)_
+Add variables to your .bash_profile: _(skip this section after initial setup)_<br> 
 `export GOPATH=$HOME/go`<br>
 `export PATH=$PATH:/usr/local/go/bin:$GOPATH/bin`<br>
 `export SPANNER_EMULATOR_HOST="localhost:9010"`<br>
