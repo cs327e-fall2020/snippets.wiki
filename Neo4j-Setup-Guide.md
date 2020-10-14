@@ -42,7 +42,7 @@ If your connection failed, troubleshoot and resolve before continuing. <br>
 
 **Run these steps on your laptop / desktop computer.** 
 
-5. Set up an SSH tunnel to your Jupyter notebook:
+5. Set up SSH tunnel for accessing Neo4j Browser:
 - Install the Cloud SDK for your OS. Use the interactive installer from [here](https://cloud.google.com/sdk/docs/downloads-interactive).<br>
 - Open a terminal (OSX) or command-line window (Windows) and run `gcloud init`. Go through the prompts by entering your project_id and authenticating with your gmail account. <br>
 - Set these 3 environment variables:<br>
@@ -56,6 +56,7 @@ Note: The export command won't work on Windows. On Windows, you'll need to run: 
 `setx ZONE "{your_zone}"` <br>
 `setx INSTANCE_NAME "{your_jupyter_instance}"` <br> <br>
 
-
-- Set up port forwarding: <br>
+- Set up SSH tunnel: <br>
 `gcloud compute ssh --project $PROJECT_ID --zone $ZONE $INSTANCE_NAME -- -L 7474:localhost:7474 -L 7687:localhost:7687 ` <br>
+
+- Open your favorite browser and go to [http://localhost:7474](http://localhost:7474)
