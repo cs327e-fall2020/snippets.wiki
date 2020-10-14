@@ -50,13 +50,15 @@ If your connection failed, troubleshoot and resolve before continuing. <br>
    `export ZONE={your_zone}` (e.g. us-central1-a)<br>
   ` export INSTANCE_NAME=<your_jupyter_instance>` (e.g. notebook)<br>
 
-Note: The export command won't work on Windows. On Windows, you'll need to run: <br>
+Note: The `export` command won't work on Windows. On Windows, you'll need to use `setx` instead as follows: <br>
 
 `setx PROJECT_ID "{your_project_id}"` <br>
 `setx ZONE "{your_zone}"` <br>
-`setx INSTANCE_NAME "{your_jupyter_instance}"` <br> <br>
+`setx INSTANCE_NAME "{your_jupyter_instance}"` <br> 
 
 - Set up SSH tunnel: <br>
 `gcloud compute ssh --project $PROJECT_ID --zone $ZONE $INSTANCE_NAME -- -L 7474:localhost:7474 -L 7687:localhost:7687 ` <br>
+
+If you get any errors, stop and debug. 
 
 - Open your favorite browser and go to [http://localhost:7474](http://localhost:7474)
