@@ -48,14 +48,14 @@ Available kernels:
 
 Note: To run a beam pipeline from a python notebook, choose the beam_kernel kernel from the Kernel menu.
 
-8. Test your Apache Beam setup by running the Wordcount example using the Direct Runner:
+7. Test your Apache Beam setup by running the Wordcount example using the Direct Runner:
 ```
 python -m apache_beam.examples.wordcount --output wordcount.out
 ```
 If you see any errors in stdout, stop and debug.
 Open wordcount.out-00000-of-00001 and examine the output
 
-9. Test your Dataflow setup by running the Wordcount example using the Dataflow Runner:
+8. Test your Dataflow setup by running the Wordcount example using the Dataflow Runner:
 Replace $PROJECT_ID and $BUCKET with your project id and bucket name.
 ```
 export PROJECT_ID=cs327e-sp2020
