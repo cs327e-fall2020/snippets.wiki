@@ -6,13 +6,13 @@ Follow this guide to set up your Apache Beam and Dataflow environment on GCP.
 
 2. Create a Cloud Storage bucket: 
    
-   GCP Console -> Navigation Menu -> Storage -> Browser -> Create Bucket
+   GCP Console -> Navigation Menu -> Storage -> Browser -> Create Bucket<br>
 
-   Bucket name: <group name>-<some unique suffix>
-   Location type: Region
-   Location: us-central1 (Iowa)
-   Storage Class: Standard
-   Create 3 folders in your bucket, name them: staging, temp, output
+   Bucket name: <group name>-<some unique suffix><br>
+   Location type: Region<br>
+   Location: us-central1 (Iowa)<br>
+   Storage Class: Standard<br>
+   Create 3 folders in your bucket with these names: staging, temp, output<br>
 
    Note: bucket names are unique on GCP, that's why you'll need to add a unique suffix to your group name.
    The 3 folders will be used by the WordCount example to store the outputs from the job.
