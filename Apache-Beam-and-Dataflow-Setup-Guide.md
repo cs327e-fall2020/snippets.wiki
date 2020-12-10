@@ -1,21 +1,21 @@
 Follow this guide to set up your Apache Beam and Dataflow environment on GCP.
 
-1. Enable the Dataflow API
+1. Enable the Dataflow API:
 
-GCP Console -> Navigation Menu -> APIs & Services -> Add APIs and Services -> enter Dataflow in the search bar -> click Enable
+   GCP Console -> Navigation Menu -> APIs & Services -> Add APIs and Services -> enter Dataflow in the search bar -> click Enable
 
-2. Create a Cloud Storage bucket (Storage -> Browser -> Create Bucket)
-Bucket name: <group name>-<some unique suffix>
-Click Continue
-Location type: Region
-Location: us-central1 (Iowa)
-Click Continue
-Storage Class: Standard
-Click Create
-Create 3 folders inside your bucket. Folder names: staging, temp, output
+2. Create a Cloud Storage bucket: 
+   
+   GCP Console -> Navigation Menu -> Storage -> Browser -> Create Bucket
 
-Note: bucket names are unique on GCP, that's why you'll need to add a unique suffix to your group name.
-The 3 folders will be used by the WordCount example to store the output from the program.
+   Bucket name: <group name>-<some unique suffix>
+   Location type: Region
+   Location: us-central1 (Iowa)
+   Storage Class: Standard
+   Create 3 folders in your bucket, name them: staging, temp, output
+
+   Note: bucket names are unique on GCP, that's why you'll need to add a unique suffix to your group name.
+   The 3 folders will be used by the WordCount example to store the outputs from the job.
 
 3. Start up your Jupyter notebook instance and go to Jupyter Lab.
 
